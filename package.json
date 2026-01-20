@@ -1,0 +1,53 @@
+{
+  "name": "playwright-visual-report",
+  "version": "1.0.0",
+  "description": "Interactive visual test report with contextual commenting for Claude Code workflows",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "pvr": "dist/cli.js",
+    "playwright-visual-report": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node dist/cli.js --help",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "visual-testing",
+    "report",
+    "claude",
+    "ai",
+    "feedback",
+    "screenshot",
+    "e2e"
+  ],
+  "author": "Sean Zor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SeanZoR/playwright-visual-report.git"
+  },
+  "homepage": "https://github.com/SeanZoR/playwright-visual-report#readme",
+  "bugs": {
+    "url": "https://github.com/SeanZoR/playwright-visual-report/issues"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "dependencies": {
+    "commander": "^12.0.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
